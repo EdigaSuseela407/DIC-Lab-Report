@@ -21,12 +21,12 @@ The hardware architecture is constructed hierarchically from custom transistor-l
 
 ### 1. Transistor-Level Schematics
 
- * Full-custom schematic of the Synchronous 4-Bit Up Counter including the gate-level and flip-flop connections.*
+ * Full-custom schematic of the Synchronous 4-Bit Up Counter including the gate-level and flip-flop connections.
 
 ### 2. Physical Layout Design
 
-* Custom physical layout optimized for high density and reduced silicon area.*
+* Custom physical layout optimized for high density and reduced silicon area.
 
 ### 3. Simulation & Transient Analysis
-* Transient response waveforms verifying correct up-counting functionality along with clear and enable control transitions.*
+* Transient response waveforms verifying correct up-counting functionality along with clear and enable control transitions.
 
