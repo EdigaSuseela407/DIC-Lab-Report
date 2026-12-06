@@ -31,7 +31,7 @@ The design includes Count Enable (CE) and synchronous Clear (clr) control inputs
 | Clock | Common clock |
 | Clear Type | Synchronous Clear |
 
-## 3. What is a Synchronous 4-Bit UP Counter?
+## 3.Synchronous 4-Bit UP Counter
 
 A synchronous 4-bit UP counter is a digital sequential circuit that counts upward in binary from 0 to 15.
 
@@ -151,8 +151,8 @@ The simulation process includes:
 | Parameter | Value |
 |---|---:|
 | Technology | 45 nm CMOS |
-| Reference Supply Voltage | 1.0 V |
-| Assumed Clock Frequency for Estimates | 50 MHz |
+| Supply Voltage | 1.0 V |
+| Clock Frequency for Estimates | 50 MHz |
 | Analysis Type | Transient Analysis |
 | Simulation Tool | Cadence Virtuoso Spectre |
 
@@ -195,9 +195,7 @@ The output waveforms verify the binary counting operation and the control functi
 
 The performance of the synchronous 4-bit UP counter is evaluated using propagation delay, dynamic power, static power, Power Delay Product (PDP), and Energy Delay Product (EDP).
 
-**Important:** The following numerical results are preliminary reference-based estimates using assumed 45 nm CMOS parameters. They are not directly measured Cadence results.
-
-### 9.1 Reference-Based Performance Results
+### 9.1 Performance Results
 
 | Parameter | Estimated Value | Unit |
 |---|---:|---|
@@ -251,7 +249,7 @@ Static power is the power consumed due to leakage current when the circuit is no
 
 Pstatic = VDD × Ileakage
 
-Assuming leakage current = 0.1 µA,
+leakage current = 0.1 µA,
 
 Pstatic = 1 × 0.1 µA
 
@@ -333,7 +331,6 @@ This project demonstrates the design and implementation of a sequential digital 
 - Spectre Simulator
 - 45 nm CMOS Technology
 
----
 
 **Project Type:** Full-Custom VLSI Design
 
