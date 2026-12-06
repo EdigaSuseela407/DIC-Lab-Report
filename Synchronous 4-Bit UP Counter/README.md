@@ -152,7 +152,7 @@ The simulation process includes:
 |---|---:|
 | Technology | 45 nm CMOS |
 | Supply Voltage | 1.0 V |
-| Clock Frequency for Estimates | 50 MHz |
+| Clock Frequency | 50 MHz |
 | Analysis Type | Transient Analysis |
 | Simulation Tool | Cadence Virtuoso Spectre |
 
