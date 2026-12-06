@@ -154,7 +154,7 @@ The simulation process includes:
 | Supply Voltage | 1.0 V |
 | Clock Frequency | 50 MHz |
 | Analysis Type | Transient Analysis |
-| Simulation Tool | Cadence Virtuoso Spectre |
+| Simulation Tool | Cadence Virtuoso  |
 
 ## 8. Simulation Waveform Analysis
 
