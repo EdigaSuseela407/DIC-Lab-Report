@@ -150,7 +150,7 @@ The simulation process includes:
 
 | Parameter | Value |
 |---|---:|
-| Technology | 45 nm CMOS |
+| Technology | 45 nm  |
 | Supply Voltage | 1.0 V |
 | Clock Frequency | 50 MHz |
 | Analysis Type | Transient Analysis |
