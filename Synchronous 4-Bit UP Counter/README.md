@@ -319,8 +319,6 @@ The design integrates four Master-Slave D Flip-Flops with AND and XOR logic gate
 
 The transient simulation demonstrates the expected counting behavior, common-clock operation, and control functionality through Count Enable and synchronous Clear inputs.
 
-The preliminary reference-based performance analysis provides estimates of propagation delay, dynamic power, static power, PDP and EDP.
-
 This project demonstrates the design and implementation of a sequential digital circuit at the transistor level using Cadence Virtuoso.
 
 ## 13. Tools and Technologies
@@ -328,7 +326,6 @@ This project demonstrates the design and implementation of a sequential digital 
 - Cadence Virtuoso Schematic Editor
 - Cadence Virtuoso Layout Suite
 - Cadence Virtuoso Analog Design Environment (ADE)
-- Spectre Simulator
 - 45 nm CMOS Technology
 
 
@@ -339,5 +336,5 @@ This project demonstrates the design and implementation of a sequential digital 
 **Technology:** 45 nm CMOS
 
 **Design Tool:** Cadence Virtuoso
- and enable control transitions.
+ 
 
