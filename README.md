@@ -227,7 +227,7 @@ tPD = (20 + 22) / 2 = 21 ps
 
 Total average power is measured across the complete 16-state counting cycle (0 to 160 ns) using 
 
-** average((-1 * VT("/net3") * IT("/V2/PLUS"))):**
+average((-1 * VT("/net3") * IT("/V2/PLUS"))):
 
 Ptotal = Pdynamic + Pstatic
 
