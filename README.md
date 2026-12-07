@@ -197,18 +197,18 @@ The performance of the synchronous 4-bit UP counter is evaluated using propagati
 
 ## 9.1 Performance Results ##
 
-**Parameter**                      **Value**                   **Unit**
-Technology Node                 45                      nm
-Supply Voltage (VDD)            1.0                     V
-Clock Frequency (f)             100                     MHz
-tPHL                            20                      ps
-tPLH                            22                      ps
-Average Propagation Delay (tPD) 21                      ps
-Dynamic Power (Pdynamic)        164.105 (0.1641)        nW (µW)
-Static Power (Pstatic)          684.456 (0.6845)        nW (µW)
-Total Power (Ptotal)            848.561 (0.8486)        nW (µW)
-Power Delay Product (PDP)       0.01782 (17.82 aJ)      fJ
-Energy Delay Product (EDP)      0.0003742               fJ·ns
+**Parameter**           |           **Value**          |         **Unit**
+Technology Node         |        45                     | nm
+Supply Voltage (VDD)     |       1.0                    | V
+Clock Frequency (f)       |      100                    | MHz
+tPHL                       |     20                      | ps
+tPLH                          |  22                      |ps
+Average Propagation Delay (tPD)| 21                      |ps
+Dynamic Power (Pdynamic)       |164.105 (0.1641)        |nW (µW)
+Static Power (Pstatic)         | 684.456 (0.6845)        |nW (µW)
+Total Power (Ptotal)           |848.561 (0.8486)        |nW (µW)
+Power Delay Product (PDP)       |0.01782 (17.82 aJ)      |fJ
+Energy Delay Product (EDP)      |0.0003742               |fJ·ns
 
 ## 9.2 Propagation Delay
 
