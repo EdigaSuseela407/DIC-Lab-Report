@@ -191,97 +191,73 @@ When clr is asserted, the counter is synchronously cleared to `0000` at the next
 
 The output waveforms verify the binary counting operation and the control functionality.
 
-## 9. Performance Analysis
+**9. Performance Analysis**
 
-The performance of the synchronous 4-bit UP counter is evaluated using propagation delay, dynamic power, static power, Power Delay Product (PDP), and Energy Delay Product (EDP).
+The performance of the synchronous 4-bit UP counter is evaluated using propagation delay, dynamic power, static power, Power Delay Product (PDP), and Energy Delay Product (EDP) obtained from Cadence Virtuoso ADE L transient simulations at the 45 nm technology node.
 
-### 9.1 Performance Results
+**9.1 Performance Results**
 
-| Parameter | Value | Unit |
-|---|---:|---|
-| Technology Node | 45 | nm |
-| Supply Voltage | 1.0 | V |
-| Clock Frequency | 50 | MHz |
-| tPHL | 20 | ps |
-| tPLH | 22 | ps |
-| Average Propagation Delay | 21 | ps |
-| Dynamic Power | 1.50 | µW |
-| Static Power | 0.10 | µW |
-| Total Power | 1.60 | µW |
-| PDP | 0.0336 | fJ |
-| EDP | 0.0007056 | fJ·ns |
+**Parameter**                      **Value**                   **Unit**
+Technology Node                 45                      nm
+Supply Voltage (VDD)            1.0                     V
+Clock Frequency (f)             100                     MHz
+tPHL                            20                      ps
+tPLH                            22                      ps
+Average Propagation Delay (tPD) 21                      ps
+Dynamic Power (Pdynamic)        164.105 (0.1641)        nW (µW)
+Static Power (Pstatic)          684.456 (0.6845)        nW (µW)
+Total Power (Ptotal)            848.561 (0.8486)        nW (µW)
+Power Delay Product (PDP)       0.01782 (17.82 aJ)      fJ
+Energy Delay Product (EDP)      0.0003742               fJ·ns
 
-### 9.2 Propagation Delay
+**9.2 Propagation Delay**
 
-Propagation delay represents the time taken for the output to respond to an input transition.
-
-- tPHL: High-to-low output propagation delay.
-- tPLH: Low-to-high output propagation delay.
+Propagation delay represents the time taken for the output to respond to an active clock transition.
+• tPHL: High-to-low output propagation delay = 20 ps
+• tPLH: Low-to-high output propagation delay = 22 ps
 
 Average propagation delay:
-
 tPD = (tPHL + tPLH) / 2
+tPD = (20 + 22) / 2 = 21 ps
 
-tPD = (20 + 22) / 2
+**9.3 Total Power**
 
-**tPD = 21 ps**
+Total average power is measured across the complete 16-state counting cycle (0 to 160 ns) using average((-1 * VT("/net3") * IT("/V2/PLUS"))):
 
-### 9.3 Dynamic Power
+Ptotal = Pdynamic + Pstatic
+Ptotal = 164.105 nW + 684.456 nW = 848.561 nW (0.8486 µW)
 
-Dynamic power is the power consumed during switching activity in the circuit.
+**9.4 Static Power**
 
-Pdynamic = α × CL × VDD² × f
-
-Where:
-
-- α = Switching activity factor = 0.2
-- CL = Effective switched capacitance = 150 fF
-- VDD = Supply voltage = 1 V
-- f = Clock frequency = 50 MHz
-
-Pdynamic = 0.2 × 150 × 10⁻¹⁵ × 1² × 50 × 10⁶
-
-**Pdynamic = 1.50 µW**
-
-### 9.4 Static Power
-
-Static power is the power consumed due to leakage current when the circuit is not switching.
+Static power is the power consumed due to subthreshold and gate-oxide leakage currents when the circuit is in a steady (non-switching) state. In Cadence ADE L, it is measured over a non-switching window (2 ns to 8 ns) using average(clip((-1 * VT("/net3") * IT("/V2/PLUS")) 2e-09 8e-09)).
 
 Pstatic = VDD × Ileakage
 
-leakage current = 0.1 µA,
+With VDD = 1.0 V and simulated average standby leakage current Ileakage = 684.456 nA:
+Pstatic = 1.0 V × 684.456 nA = 684.456 nW (0.6845 µW)
 
-Pstatic = 1 × 0.1 µA
+**9.5 Dynamic Power**
 
-**Pstatic = 0.10 µW**
+Dynamic power is the power consumed during logic transitions and capacitive charging/discharging in the circuit. In ADE L, it is obtained by subtracting static standby power from total average power (P_total - p_static):
 
-### 9.5 Total Power
+Pdynamic = Ptotal - Pstatic
+Pdynamic = 848.561 nW - 684.456 nW = 164.105 nW (0.1641 µW)
 
-Ptotal = Pdynamic + Pstatic
+**9.6 Power Delay Product (PDP)**
 
-Ptotal = 1.50 + 0.10
-
-**Ptotal = 1.60 µW**
-
-### 9.6 Power Delay Product (PDP)
-
-PDP represents the product of power consumption and propagation delay.
+PDP represents the energy efficiency metric defined as the product of total average power consumption and average propagation delay:
 
 PDP = Ptotal × tPD
+PDP = (848.561 × 10^-9 W) × (21 × 10^-12 s)
+PDP = 1.78198 × 10^-17 J = 0.01782 fJ (17.82 aJ)
 
-PDP = 1.60 × 10⁻⁶ × 21 × 10⁻¹²
+**9.7 Energy Delay Product (EDP)**
 
-**PDP = 0.0336 fJ**
+EDP evaluates both energy efficiency and switching speed by multiplying PDP by the average propagation delay:
 
-### 9.7 Energy Delay Product (EDP)
-
-EDP represents the product of Power Delay Product and propagation delay.
-
-EDP = Ptotal × tPD²
-
-EDP = 1.60 × 10⁻⁶ × (21 × 10⁻¹²)²
-
-**EDP = 0.0007056 fJ·ns**
+EDP = Ptotal × tPD^2 = PDP × tPD
+EDP = (848.561 × 10^-9 W) × (21 × 10^-12 s)^2
+EDP = 3.74215 × 10^-28 J·s = 0.0003742 fJ·ns
 
 ## 10. Design Outcomes
 
