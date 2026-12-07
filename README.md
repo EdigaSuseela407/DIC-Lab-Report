@@ -198,6 +198,7 @@ The performance of the synchronous 4-bit UP counter is evaluated using propagati
 ## 9.1 Performance Results ##
 
 **Parameter**           |           **Value**          |         **Unit**
+|---|---|---|
 Technology Node         |        45                     | nm
 Supply Voltage (VDD)     |       1.0                    | V
 Clock Frequency (f)       |      100                    | MHz
