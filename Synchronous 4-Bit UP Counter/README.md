@@ -197,7 +197,7 @@ The performance of the synchronous 4-bit UP counter is evaluated using propagati
 
 ### 9.1 Performance Results
 
-| Parameter | Estimated Value | Unit |
+| Parameter | Value | Unit |
 |---|---:|---|
 | Technology Node | 45 | nm |
 | Supply Voltage | 1.0 | V |
