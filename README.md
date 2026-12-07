@@ -152,7 +152,7 @@ The simulation process includes:
 |---|---:|
 | Technology | 45 nm  |
 | Supply Voltage | 1.0 V |
-| Clock Frequency | 50 MHz |
+| Clock Frequency | 100 MHz |
 | Analysis Type | Transient Analysis |
 | Simulation Tool | Cadence Virtuoso  |
 
